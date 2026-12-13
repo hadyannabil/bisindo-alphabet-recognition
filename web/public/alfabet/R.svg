@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1405 674 159 188">
+<title>Peragaan huruf R BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M1412 852 L1427 802 Q1408 772 1424 746 L1437 733 L1444 691 Q1449 677 1456 691 L1454 734 L1485 728 Q1501 728 1490 742 L1478 755 Q1484 777 1461 808 L1454 852 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M1437 733 L1454 734 M1478 755 Q1467 742 1431 753 M1490 742 L1461 745 M1432 768 Q1444 752 1457 760 Q1469 768 1461 777 M1434 783 Q1447 767 1458 780 Q1465 790 1457 794 M1454 747 Q1479 755 1470 783 M1427 802 Q1444 819 1461 808" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1444 707 l8 1 M1442 714 l9 1 M1439 724 l10 1 M1471 735 l1 6 M1482 733 l9 -2 q0 6 -8 8 Z M1448 749 v6 M1448 761 v6 M1449 779 v6 M1436 815 l14 2" fill="none" stroke-width="1.55" opacity="0.77"/>
+<g fill="none" stroke="#ddd" stroke-width="3"><path d="M1509 748 Q1504 730 1512 716 M1520 753 Q1532 737 1522 710 M1535 760 Q1550 733 1536 702"/>
+</g></g>
+</svg>

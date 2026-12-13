@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="113 396 206 177">
+<title>Peragaan huruf G BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M284 564 Q270 539 250 530 L220 534 Q199 534 199 521 Q190 516 192 505 Q181 504 184 493 Q176 482 192 474 Q206 461 241 470 Q260 475 275 490 L310 520 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M184 493 Q192 485 214 489 M192 505 Q196 500 214 503 M199 521 Q202 514 219 517 M206 474 L219 474 M224 485 Q216 492 222 497" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M196 477 l2 8 M199 493 v6 M203 507 l1 6 M211 522 v6 M256 517 q7 1 11 8" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M124 546 L121 478 Q174 424 196 412 Q205 401 221 408 Q258 406 245 426 Q251 435 241 443 Q245 451 236 457 Q240 470 222 470 L201 472 Q192 478 183 486 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M245 426 Q234 423 224 426 M241 443 Q233 439 223 442 M236 457 L223 455 M222 408 Q212 415 199 416 M215 430 L211 434" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M237 416 v6 M233 428 v7 M230 445 v6 M215 456 l-5 2 M156 491 l20 -16" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

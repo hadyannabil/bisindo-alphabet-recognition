@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="397 401 204 179">
+<title>Peragaan huruf H BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M405 558 Q429 533 440 496 L452 459 L464 419 C469 406 483 411 478 428 L471 459 L505 454 Q519 452 520 462 Q522 471 510 472 L492 475 Q502 483 492 493 Q498 501 488 509 Q488 518 468 523 L441 572 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M471 459 Q459 461 454 469 M492 475 Q480 475 468 482 M492 493 Q483 489 470 496 M488 509 Q483 503 468 511 M468 523 L460 524 M450 488 Q445 504 451 510" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M461 442 l10 3 M458 451 l11 3 M486 461 l1 8 M499 460 v7 M509 459 q9 -2 8 5 l-7 4 Z M481 481 l2 5 M481 496 l1 5 M477 511 l2 4 M447 537 l-4 -5" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M553 570 L545 540 Q531 535 525 523 Q510 525 510 513 Q495 510 501 499 Q489 493 504 478 L521 470 L519 427 Q521 410 530 417 L540 458 Q550 472 557 500 L591 537 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M521 470 L532 467 M501 499 Q501 490 534 483 M510 513 Q510 503 537 498 M525 523 Q526 516 542 514 M545 540 L540 532" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M523 445 l10 -1 M523 453 l10 -1 M526 464 l8 -1 M507 481 l4 6 M514 495 l3 6 M523 506 l3 6 M536 519 l3 6 M555 514 l3 9" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

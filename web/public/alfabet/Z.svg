@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="388 1251 175 202">
+<title>Peragaan huruf Z BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M458 1335 Q476 1303 500 1291 Q532 1273 541 1307 Q550 1345 553 1438 Q512 1450 494 1439 L494 1373 Z" fill="#555" stroke-width="3"/>
+<path d="M498 1374 Q460 1410 427 1425 Q390 1439 398 1402 L435 1305 Q436 1293 424 1285 L408 1277 C394 1272 403 1260 418 1262 L451 1260 Q479 1271 468 1312 L459 1342 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M459 1342 Q453 1379 432 1404 M424 1285 Q431 1281 446 1287 M411 1278 L455 1274 M447 1275 Q450 1288 465 1287 M435 1305 Q447 1314 462 1311 M433 1311 Q444 1318 456 1318 M447 1292 L455 1299 M399 1405 Q402 1428 424 1417" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M409 1266 h9 v8 h-10 q-4 -3 1 -8 M427 1265 v8 M438 1264 v8 M450 1318 l-2 12 M434 1332 l-16 44 M443 1400 l17 -16 M429 1415 l7 -4" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

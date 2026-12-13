@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="388 134 233 182">
+<title>Peragaan huruf B BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M604 308 Q586 274 554 257 Q537 255 533 242 Q525 239 527 234 Q511 242 512 229 Q514 224 532 205 L535 175 L534 151 Q536 139 544 149 L554 184 L573 217 Q581 234 613 254 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M532 205 Q550 202 552 213 M527 234 Q520 222 545 215 Q556 211 559 223 M533 242 Q528 230 551 224 Q562 221 564 234 M542 253 Q534 245 548 238 L561 234 M514 226 Q524 220 525 229" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M537 171 l9 -2 M539 179 l8 -1 M539 197 l9 -2 M532 224 l2 6 M541 233 l2 5 M552 242 l2 5 M573 238 q1 8 9 13 M573 263 l8 -5" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M397 271 Q393 215 418 192 Q444 173 487 157 L530 144 C541 141 542 155 531 160 L501 171 L525 166 C539 164 541 177 530 181 L504 189 L526 186 C539 185 538 198 529 201 L496 206 Q484 227 460 226 Q438 224 425 240 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M501 171 L480 179 M504 189 L486 194 M496 206 L476 209 M462 190 Q474 184 479 187" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M493 159 l3 7 M512 154 l2 6 M519 151 l10 -3 q7 1 1 8 l-9 3 Z M503 175 l2 7 M521 171 l10 -2 q5 4 -1 7 l-8 2 Z M505 193 l1 6 M519 191 l10 -1 q4 5 -1 7 l-9 1 Z M441 189 q-5 7 -12 9" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

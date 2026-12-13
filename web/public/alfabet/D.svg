@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="876 133 206 160">
+<title>Peragaan huruf D BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M1055 286 L1044 262 Q1021 251 1008 251 Q996 251 995 241 Q983 244 984 235 Q972 233 981 222 L999 204 L998 166 Q996 148 1007 151 Q1014 154 1014 170 L1021 199 Q1039 213 1044 228 L1074 250 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M999 204 Q1017 200 1023 210 M984 235 Q984 221 1011 213 Q1028 207 1027 218 M995 241 Q990 230 1012 222 Q1026 215 1033 227 M1005 250 Q1000 241 1020 233 L1032 229 M981 223 L989 224" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1002 175 l10 -1 M1003 182 l9 -1 M1004 196 l10 -2 M1000 221 l3 6 M1007 232 l4 4 M1017 239 l2 6 M1041 257 l7 -5" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M890 278 Q878 239 900 213 L917 201 L935 171 Q941 162 952 162 L971 147 Q983 138 995 145 L1003 150 C1011 158 1006 166 997 163 L984 157 L970 170 Q986 181 979 193 L995 189 C1010 186 1010 202 999 204 L982 207 Q965 220 941 224 Q921 226 908 250 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M952 162 Q961 162 970 170 M944 172 Q953 172 967 190 C971 200 962 202 956 197 L943 188 M979 193 Q971 197 965 202 M955 197 Q961 207 953 209 L941 203 M967 199 Q970 207 979 207 M923 215 Q932 222 940 223" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M963 161 l5 5 M977 147 l3 7 M961 183 l-6 4 M951 197 l-5 4 M983 195 l2 7 M994 195 q10 -4 8 4 l-8 2 Z" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="97 689 158 177">
+<title>Peragaan huruf M BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M190 852 L174 809 Q157 787 157 753 L157 731 Q160 715 168 726 L176 753 L188 707 C194 691 206 697 201 714 L195 743 L214 706 Q224 695 227 710 L215 742 L223 725 Q233 711 237 726 L219 766 L235 758 Q248 753 247 765 Q246 771 231 778 L212 788 Q201 797 210 815 L234 852 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M176 753 L179 764 M195 743 L192 754 M215 742 L208 756 M219 766 Q204 770 196 791 M167 769 Q194 753 205 769 M180 810 Q190 815 203 809 M188 773 L179 795" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M161 742 l7 -2 M162 748 l8 -1 M190 716 l7 2 M186 732 l8 2 M214 720 l7 3 M209 731 l7 3 M222 746 l6 3 M215 756 l7 4 M233 763 l3 7 M181 816 l17 -1 M186 824 l8 1" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M104 828 L148 786 L172 758 Q179 750 185 759 Q188 764 176 777 L191 763 Q199 758 201 769 L186 789 L201 774 Q214 766 212 781 L185 811 Q166 836 144 842 L123 857 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M176 777 L157 795 M186 789 L167 810 M185 811 L177 818 M150 809 Q143 823 135 824" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M166 770 l6 5 M175 761 q7 -7 8 0 l-5 6 Z M157 781 l6 5 M187 771 l6 5 M176 783 l6 5 M167 793 l6 6 M193 791 l5 5 M152 808 l6 3" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

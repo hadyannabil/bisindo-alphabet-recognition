@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1115 674 188 188">
+<title>Peragaan huruf Q BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M1127 854 L1122 829 Q1130 804 1152 785 L1166 778 L1186 749 Q1198 741 1196 754 L1181 785 Q1190 792 1187 799 Q1203 805 1187 819 L1165 835 Q1154 841 1147 841 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M1166 778 Q1174 777 1181 785 M1152 785 Q1167 778 1180 797 Q1185 812 1170 805 L1161 797 M1170 805 Q1179 820 1165 815 L1154 804 M1165 815 Q1167 825 1159 824 L1149 813 M1187 799 Q1191 810 1173 819 M1129 834 L1147 841" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1180 764 l7 4 M1174 773 l7 4 M1173 793 l-4 4 M1164 803 l-4 4 M1158 814 l-4 4" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M1257 853 L1245 780 L1211 767 L1191 767 Q1179 765 1187 748 Q1192 729 1214 721 L1201 702 Q1192 686 1204 690 L1229 709 L1220 692 Q1218 677 1229 687 L1250 712 L1254 705 Q1266 692 1265 711 L1260 744 L1278 771 L1295 806 Z M1201 752 L1214 753 Q1223 747 1219 738 Q1205 737 1201 752 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M1201 752 Q1198 759 1190 753 M1214 753 L1210 764 M1214 721 Q1226 717 1229 726 M1229 709 L1234 723 M1250 712 L1249 730 M1245 780 Q1261 781 1269 772 M1236 746 Q1230 753 1233 762" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1209 704 l5 -5 M1228 700 l6 -5 M1236 707 l7 -5 M1253 721 h8 M1193 743 l7 3 M1252 786 l12 -4" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

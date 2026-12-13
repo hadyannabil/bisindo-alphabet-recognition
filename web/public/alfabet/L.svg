@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1392 396 151 186">
+<title>Peragaan huruf L BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M1399 570 L1427 523 L1429 501 Q1426 490 1442 484 Q1441 477 1453 474 Q1453 467 1464 463 L1466 419 C1467 401 1480 401 1482 417 L1483 468 L1489 491 L1516 477 Q1532 470 1534 485 Q1534 491 1507 502 Q1485 528 1466 536 L1451 573 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M1464 463 Q1480 462 1483 477 M1453 474 Q1461 468 1476 485 Q1480 493 1472 496 M1442 484 Q1448 476 1465 493 Q1471 502 1461 505 L1447 494 M1429 501 Q1438 490 1450 501 Q1457 510 1449 514 Q1443 517 1437 509 M1489 491 Q1476 498 1462 518 M1427 523 Q1440 541 1461 537" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1470 428 l9 0 M1471 434 h8 M1470 450 h8 M1503 487 l5 8 M1522 480 l-4 7 M1438 491 l5 -4 M1451 488 l5 -4 M1464 479 l4 -5 M1455 522 q-1 -6 -7 -6 M1432 543 l16 4" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

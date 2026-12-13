@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="676 970 95 198">
+<title>Peragaan huruf U BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M701 1159 L716 1106 Q710 1097 695 1088 Q678 1069 695 1043 L704 1025 L707 988 Q710 970 719 987 L725 1025 L735 1029 L741 1004 C746 988 759 991 757 1005 L754 1034 Q764 1069 758 1098 L753 1159 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M704 1025 Q720 1017 731 1037 Q732 1049 722 1044 L715 1038 L701 1047 M735 1029 Q738 1052 731 1064 M695 1062 Q710 1038 721 1051 Q729 1060 717 1066 M697 1074 Q709 1055 718 1066 Q724 1076 713 1079 M751 1078 Q746 1064 733 1064 Q725 1063 720 1075 Q719 1084 732 1083 M716 1106 Q737 1120 758 1098" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M710 1002 h8 M710 1010 h10 M740 1020 l12 3 M739 1024 l9 4 M717 1027 l-5 5 M711 1050 l3 5 M712 1068 l3 4 M725 1116 l13 1 M731 1080 q-10 2 -6 -6 l6 -3 Z" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

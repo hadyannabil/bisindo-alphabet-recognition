@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="89 133 246 158">
+<title>Peragaan huruf A BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M100 282 Q94 235 103 221 Q109 211 136 200 Q141 194 148 193 Q154 181 164 182 Q176 182 193 160 L204 144 C210 136 218 147 210 161 L186 195 Q195 215 186 227 Q211 225 212 237 Q213 246 203 246 L161 244 Q137 243 127 249 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M104 231 Q121 244 142 239 L210 238 Q212 246 203 246 L162 244 Q140 243 127 249 L100 282 L114 249 Z" fill="#222" opacity=".14" stroke="none"/>
+<path d="M165 182 Q176 184 186 195 M148 193 Q157 190 166 204 L177 221 C184 233 170 237 163 226 L154 215 M136 200 Q143 198 154 215 L162 229 C165 238 153 241 147 234 L135 221 M119 221 Q126 212 134 220 L145 233 Q149 243 138 244 M105 234 Q111 246 127 249 M178 225 L186 227 M170 232 Q184 237 196 234" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M187 176 l7 6 M195 165 l5 5 M167 196 l-6 3 M176 211 l-5 3 M153 216 l-4 3 M143 228 l-5 3 M185 235 l-1 5 M202 233 q-5 0 -4 7 l10 1 M112 264 l-5 9" fill="none" stroke-width="1.55" opacity="0.77"/>
+<g transform="translate(424 0) scale(-1 1)"><path d="M100 282 Q94 235 103 221 Q109 211 136 200 Q141 194 148 193 Q154 181 164 182 Q176 182 193 160 L204 144 C210 136 218 147 210 161 L186 195 Q195 215 186 227 Q211 225 212 237 Q213 246 203 246 L161 244 Q137 243 127 249 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M104 231 Q121 244 142 239 L210 238 Q212 246 203 246 L162 244 Q140 243 127 249 L100 282 L114 249 Z" fill="#222" opacity=".14" stroke="none"/>
+<path d="M165 182 Q176 184 186 195 M148 193 Q157 190 166 204 L177 221 C184 233 170 237 163 226 L154 215 M136 200 Q143 198 154 215 L162 229 C165 238 153 241 147 234 L135 221 M119 221 Q126 212 134 220 L145 233 Q149 243 138 244 M105 234 Q111 246 127 249 M178 225 L186 227 M170 232 Q184 237 196 234" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M187 176 l7 6 M195 165 l5 5 M167 196 l-6 3 M176 211 l-5 3 M153 216 l-4 3 M143 228 l-5 3 M185 235 l-1 5 M202 233 q-5 0 -4 7 l10 1 M112 264 l-5 9" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g></g>
+</svg>

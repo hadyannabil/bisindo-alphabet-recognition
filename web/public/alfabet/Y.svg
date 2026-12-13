@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="92 1224 159 230">
+<title>Peragaan huruf Y BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M99 1439 L152 1357 L144 1311 Q142 1297 165 1293 L150 1247 C146 1231 157 1229 164 1241 L181 1279 Q195 1276 196 1295 Q207 1300 207 1311 L231 1291 Q247 1287 241 1305 L208 1343 L187 1359 L155 1442 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M165 1293 L171 1311 M181 1279 L190 1302 M196 1295 L196 1310 M207 1311 L203 1324 M145 1317 Q153 1304 166 1302 M152 1357 Q162 1365 180 1358 M191 1339 Q190 1329 204 1324" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M159 1259 l10 -4 M162 1266 l9 -4 M169 1285 l10 -4 M180 1297 l8 -4 M220 1305 l8 7 M213 1311 l9 7 M230 1298 l8 -3 q3 5 -5 10 Z M147 1381 l12 5" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M202 1442 L177 1423 Q149 1412 163 1386 Q141 1375 157 1366 Q166 1362 183 1374 L193 1349 L193 1319 Q195 1301 204 1312 L218 1377 Q218 1402 236 1431 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M163 1386 L177 1393 M162 1400 L177 1404 M183 1374 Q194 1375 199 1361 M193 1349 L186 1370 M215 1366 Q220 1388 207 1398" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M197 1332 l9 -2 M197 1338 l11 -2 M198 1353 l12 -2 M160 1369 l8 3 l-3 7 q-9 -4 -5 -10 Z M175 1373 l-4 9 M170 1391 l-3 5 M171 1405 l-2 6 M208 1413 l10 -4" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

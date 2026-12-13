@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="678 676 130 192">
+<title>Peragaan huruf O BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M685 851 L703 813 L704 786 Q684 762 690 734 Q692 720 699 729 L705 746 L713 708 C719 684 734 691 729 711 L724 738 L749 690 C759 676 767 688 758 706 L746 742 Q765 725 782 746 L796 760 Q802 783 780 794 L757 820 L740 832 L730 858 Z M751 763 Q761 749 767 752 L782 766 Q782 777 769 778 Q752 773 751 763 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M705 746 L705 755 M724 738 L720 751 M746 742 Q729 754 730 765 M751 763 Q739 755 746 749 M769 778 Q759 782 751 778 M782 766 Q789 765 796 760 M704 786 Q701 771 716 762 M706 824 Q724 835 740 832 M777 792 Q761 796 747 784" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M692 744 l8 -2 M693 750 l7 -2 M715 716 l9 2 M712 723 l9 2 M711 738 l9 1 M745 706 l9 4 M739 716 l9 4 M734 727 l9 4 M757 740 l4 7 M773 743 l-5 5 M784 750 l-4 5 M779 780 l6 6 M752 806 q-13 -3 -17 -12 M721 836 h11" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

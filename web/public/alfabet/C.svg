@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="671 139 151 164">
+<title>Peragaan huruf C BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M688 296 Q669 261 685 246 L705 228 L727 189 Q735 178 748 176 L770 152 Q777 147 800 149 C815 150 810 164 801 165 L778 167 L766 183 Q787 198 776 215 L797 211 Q816 206 812 222 Q809 229 779 233 L758 246 Q748 251 728 254 Q717 256 706 273 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M748 176 L766 183 M741 186 L766 206 Q777 218 764 223 Q759 224 751 216 L738 206 M776 215 L771 217 M751 216 Q766 232 753 236 Q747 238 731 226 M747 235 Q753 244 736 243 M756 233 Q762 222 776 215 M767 219 L768 230" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M766 163 l7 5 M785 152 l1 9 M765 194 l-5 5 M754 211 l-5 6 M746 227 l-4 4 M790 217 l2 8 M797 215 q12 -5 12 4 l-10 4 Z M716 248 l9 -6 M701 261 l8 -7" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

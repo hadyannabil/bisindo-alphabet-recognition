@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1358 149 198 174">
+<title>Peragaan huruf F BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M1525 316 L1500 300 Q1475 299 1452 283 Q1436 282 1434 273 Q1422 269 1433 257 Q1429 237 1458 232 L1454 211 Q1455 198 1467 204 L1485 230 L1502 255 L1547 276 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M1458 232 Q1472 230 1471 242 M1433 257 Q1439 251 1461 252 Q1476 253 1473 264 M1434 273 Q1434 263 1454 264 Q1461 264 1466 270 M1448 282 Q1452 274 1466 279 M1497 263 Q1482 257 1481 242" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1461 220 l10 -4 M1446 239 l1 7 M1448 255 v5 M1444 268 v6 M1478 282 l11 8 M1505 273 l6 5" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M1366 234 L1368 178 Q1371 171 1409 158 Q1416 155 1431 160 L1496 159 C1523 160 1521 175 1504 176 L1468 179 L1512 187 Q1532 190 1520 201 Q1515 206 1473 201 L1455 204 Q1440 231 1420 228 Q1387 223 1366 234 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M1468 179 L1446 177 M1455 204 Q1445 204 1440 198 M1427 163 L1437 170" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1468 162 v10 M1492 162 v10 M1499 164 l11 1 q7 4 0 7 l-11 1 Z M1477 187 l-1 9 M1497 189 l-1 8 M1506 191 l11 1 q6 4 -1 7 l-11 -1 Z" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

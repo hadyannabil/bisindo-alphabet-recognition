@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="877 967 112 204">
+<title>Peragaan huruf V BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M885 1159 L913 1110 Q894 1084 916 1063 Q911 1054 924 1047 L914 991 C912 971 929 975 933 996 L944 1037 L950 1035 L964 995 Q973 978 981 995 L964 1050 Q975 1082 973 1092 Q968 1116 947 1131 L936 1162 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M924 1047 Q936 1052 939 1076 Q941 1086 930 1084 L916 1063 M909 1077 Q916 1065 927 1082 L936 1094 Q937 1107 926 1103 L916 1094 M945 1077 L961 1073 Q976 1076 970 1092 Q963 1107 939 1097 Q927 1093 938 1081 Z M944 1037 L938 1049 M964 1050 L950 1058 M913 1110 Q929 1131 947 1124" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M920 1000 l9 -2 M923 1010 l9 -2 M926 1020 l10 -2 M963 1008 l10 3 M961 1016 l10 4 M957 1028 l10 4 M930 1070 l6 -2 M940 1085 l8 -1 l2 10 l-9 1 Z M926 1094 l5 -3 M919 1124 l11 5" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

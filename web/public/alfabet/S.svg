@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 968 205 182">
+<title>Peragaan huruf S BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M83 1141 Q70 1112 113 1073 L132 1048 Q140 1037 160 1041 Q176 1047 159 1055 Q142 1054 138 1071 L166 1089 Q175 1104 155 1101 Q151 1112 143 1110 Q134 1123 119 1117 L99 1127 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M113 1073 Q121 1065 138 1071 M155 1101 Q150 1089 126 1085 M143 1110 Q135 1099 120 1097 M119 1117 Q114 1112 108 1113 M104 1119 L99 1127" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M148 1044 l-1 8 M135 1055 l6 4 M150 1083 l-4 5 M137 1092 l-4 5 M129 1105 l-4 5 M93 1112 l4 6" fill="none" stroke-width="1.55" opacity="0.77"/>
+<path d="M230 1142 Q237 1077 221 1066 L198 1055 L172 1054 Q158 1051 169 1042 L194 1036 Q188 1026 197 1015 Q192 1004 199 1000 L194 993 L181 990 C168 984 176 974 188 978 Q202 978 216 1001 Q239 1007 248 1034 L263 1060 Q277 1112 230 1142 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M199 1000 Q213 1001 218 1012 L235 1029 M197 1015 Q209 1009 217 1023 L226 1036 M194 1036 Q200 1021 211 1031 L215 1042 M194 1036 Q195 1043 204 1045 M221 1066 Q237 1070 249 1062" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M190 982 l-2 6 M204 990 l-5 5 M205 1015 l-3 4 M206 1005 l-2 5 M180 1043 l1 7 M191 1042 l1 7 M232 1073 l14 -3" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1134 147 158 145">
+<title>Peragaan huruf E BISINDO</title>
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient></defs>
+<g fill-rule="evenodd" stroke="#252525" stroke-linecap="round" stroke-linejoin="round"><path d="M1147 283 Q1135 223 1151 204 L1176 183 Q1190 174 1206 173 L1258 156 C1276 151 1274 165 1260 171 L1227 185 L1271 179 C1287 178 1287 193 1271 196 L1231 203 L1260 205 C1277 207 1272 221 1259 221 L1227 222 Q1208 246 1173 242 Z" fill="url(#skin)" stroke-width="3"/>
+<path d="M1227 185 L1212 190 M1231 203 L1218 205 M1227 222 L1213 221 M1198 182 Q1204 186 1203 192 M1207 209 Q1207 218 1197 224" fill="none" stroke-width="2.6" opacity="1"/>
+<path d="M1233 170 l4 7 M1249 164 l3 6 M1255 161 l9 -2 q6 4 -1 7 l-6 2 Z M1240 188 l1 7 M1258 185 l1 7 M1265 184 l10 -1 q6 4 -2 8 l-8 1 Z M1238 208 v8 M1253 208 v9 M1258 209 h8 q5 4 -1 8 h-7 Z M1160 218 q5 5 3 13" fill="none" stroke-width="1.55" opacity="0.77"/>
+</g>
+</svg>
